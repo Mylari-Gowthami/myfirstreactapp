@@ -1,1 +1,1 @@
-"messege = 'This is my first file'"
+"message = 'This is example of feature/update message'"
